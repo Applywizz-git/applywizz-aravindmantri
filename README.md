@@ -111,4 +111,3 @@ Proven record of delivering production-ready, cost-efficient data solutions acro
 
 ---
 
-> ✨ *“Transforming raw data into reliable insights through automation, cloud innovation, and scalable engineering.”*
