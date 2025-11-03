@@ -5,7 +5,7 @@ const experiences = [
   {
     title: "Cloud Data Engineer",
     company: "Experien",
-    location: "USA",
+    location: "New York",
     period: "Jan 2024 - Present",
     responsibilities: [
       "Designed scalable ETL pipelines using Azure Data Factory and Databricks, processing multi-terabyte datasets.",
